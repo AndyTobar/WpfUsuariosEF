@@ -1,0 +1,18 @@
+o ¿Dónde ocurre la validación de contraseña?
+Ocurre dentro de la clase de la ventana de Login.xaml. Ya que ahi
+se hace un VerifyPassword, esto con el fin de evitar
+que se dupliquen unos datos u contraseña, que es la
+que más interesa, para evitar el robo de datos. 
+o ¿Por qué se usa Hash en lugar de guardar la contraseña
+directamente?
+R//Usamos hash para encriptar la contraseña y evitar que
+se roben los datos o se acceda a los usuarios para 
+fines malos. Es motivo de seguridad para una determinada
+base de datos de alguna empresa. 
+o ¿Qué diferencia hay entre abrir una ventana con Show() y con
+ShowDialog()?
+R// Por medio del Show() se pueden abrir ventanas
+de manera independiente, pero se pueden abrir más
+ventanas y modificarse al mismo tiempo.
+EL ShowDialog() habilita un modal que se apertura, y
+no permite que se modifiquen otras ventanas a la vez. 

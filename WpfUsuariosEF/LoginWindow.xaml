@@ -1,0 +1,34 @@
+﻿<Window x:Class="WpfUsuariosEF.Views.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfUsuariosEF.Views"
+        mc:Ignorable="d"
+        Title="Login" Height="300" Width="400" WindowStartupLocation="CenterScreen">
+
+    <Grid Background="#f0f4f7" Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- Contenedor central -->
+        <StackPanel Grid.Row="1" Margin="20" Background="White" VerticalAlignment="Center" HorizontalAlignment="Center"
+                    Width="300" Height="200" >
+
+            <TextBlock Text="Iniciar Sesión" FontSize="18" FontWeight="Bold" 
+                       HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+            <Label Content="Correo:"/>
+            <TextBox x:Name="TxtCorreo" Height="30" Margin="0,0,0,10"/>
+
+            <Label Content="Contraseña:"/>
+            <PasswordBox x:Name="TxtPassword" Height="30" Margin="0,0,0,20"/>
+
+            <Button Content="Ingresar" x:Name="Agregar" Background="#1976d2" Foreground="White" 
+                    FontWeight="Bold" Click="Ingresar_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,22 @@
+﻿<Window x:Class="WpfUsuariosEF.Views.UsuarioModal"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Usuario" Height="260" Width="360"
+WindowStartupLocation="CenterOwner"
+ ResizeMode="NoResize">
+    <Grid Margin="16">
+        <StackPanel>
+            <TextBlock Text="Nombre"/>
+            <TextBox x:Name="TxtNombre" Margin="0,4,0,12"/>
+            <TextBlock Text="Correo"/>
+            <TextBox x:Name="TxtCorreo" Margin="0,4,0,12"/>
+            <TextBlock Text="Contraseña"/>
+            <PasswordBox x:Name="TxtPassword" Margin="0,4,0,12"/>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button Content="Guardar" Width="100" Margin="0,0,8,0"
+Click="Guardar_Click"/>
+                <Button Content="Cancelar" Width="100" Click="Cancelar_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>
